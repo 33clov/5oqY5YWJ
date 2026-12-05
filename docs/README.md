@@ -1,8 +1,9 @@
 # 折光资料索引
 
-最后核对：2026-12-04。
+最后核对：2026-12-05。
 
-- [应用说明与构建命令](../README.md)
+- [GitHub 首页](../README.md)
+- [项目说明与构建指南](overview.md)
 - [源码范围](source-scope.md)
 - [来源状态与文件哈希](source-snapshot.json)
 - [构建与测试记录](validation.md)
