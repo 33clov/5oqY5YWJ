@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Include shared preferences -->
+    <include domain="sharedpref" path="." />
+    <!-- Include databases -->
+    <include domain="database" path="." />
+    <!-- Include external files -->
+    <include domain="external" path="." />
+</full-backup-content>

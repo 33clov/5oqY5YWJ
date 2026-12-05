@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 由 tools/generate-launcher-icons.cjs 从 artwork/launcher/ic_launcher_v3.svg 生成。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:translateX="18.9"
+        android:translateY="16.65"
+        android:scaleX="0.65" android:scaleY="0.65">
+        <path android:fillColor="#30B99B" android:pathData="M19 27 L58 18 C65 16 69 20 70 27 L74 47 C76 60 62 69 50 75 L29 84 C22 87 18 83 17 76 L10 44 C8 35 10 30 19 27 Z" />
+        <path android:fillColor="#13928C" android:pathData="M42 44 C50 39 61 38 73 41 L90 46.7 C96.6 49.5 97.6 55.2 94.9 63.4 L84.2 89.5 C82.2 96 76.3 97.1 69.5 95.2 L40 88 C33 86 30 81 32 74 L36 55 C37 50 39 46 42 44 Z" />
+        <group>
+            <clip-path android:pathData="M19 27 L58 18 C65 16 69 20 70 27 L74 47 C76 60 62 69 50 75 L29 84 C22 87 18 83 17 76 L10 44 C8 35 10 30 19 27 Z" />
+            <path android:fillColor="#FFF5D9" android:pathData="M42 44 C50 39 61 38 73 41 L90 46.7 C96.6 49.5 97.6 55.2 94.9 63.4 L84.2 89.5 C82.2 96 76.3 97.1 69.5 95.2 L40 88 C33 86 30 81 32 74 L36 55 C37 50 39 46 42 44 Z" />
+        </group>
+        <path android:fillColor="#113E42" android:pathData="M50.15 62 A3.15 3.15 0 1 1 43.85 62 A3.15 3.15 0 1 1 50.15 62 Z M64.15 53 A3.15 3.15 0 1 1 57.85 53 A3.15 3.15 0 1 1 64.15 53 Z" />
+    </group>
+</vector>

@@ -1,0 +1,933 @@
+{
+  "verified_date": "2026-12-04",
+  "source_worktree": "encoding-integration/video-encoding-studio",
+  "branch": "feature/encoding-integration",
+  "head": "ea644d05657f2350bda1fbabdd972aba3036ccb5",
+  "working_tree_status": [
+    " M app/src/androidTest/java/top/xvii/ffmpegtool/EncodingWorkflowTest.kt",
+    " M app/src/main/java/top/xvii/ffmpegtool/encoding/ColorResolution.kt",
+    " M app/src/main/java/top/xvii/ffmpegtool/encoding/EncodingImport.kt",
+    " M app/src/main/java/top/xvii/ffmpegtool/encoding/EncodingResolver.kt",
+    " M app/src/main/java/top/xvii/ffmpegtool/encoding/EncodingSettings.kt",
+    " M app/src/main/java/top/xvii/ffmpegtool/encoding/ExportCoordinator.kt",
+    " M app/src/main/java/top/xvii/ffmpegtool/encoding/ExportDestination.kt",
+    " M app/src/main/java/top/xvii/ffmpegtool/encoding/HardwareOptions.kt",
+    " M app/src/main/java/top/xvii/ffmpegtool/encoding/SoftwareOptions.kt",
+    " M app/src/main/java/top/xvii/ffmpegtool/encoding/SourceAccess.kt",
+    " M app/src/main/java/top/xvii/ffmpegtool/encoding/hardware/HardwareEncoder.kt",
+    " M app/src/main/java/top/xvii/ffmpegtool/ui/MainActivity.kt",
+    " M app/src/main/java/top/xvii/ffmpegtool/ui/encoding/EncodingControls.kt",
+    " M app/src/main/java/top/xvii/ffmpegtool/ui/encoding/EncodingPlayback.kt",
+    " M app/src/main/java/top/xvii/ffmpegtool/ui/encoding/EncodingRuntime.kt",
+    " M app/src/main/java/top/xvii/ffmpegtool/ui/encoding/EncodingStudio.kt",
+    " M app/src/main/java/top/xvii/ffmpegtool/ui/encoding/EncodingViewModel.kt",
+    " M app/src/main/java/top/xvii/ffmpegtool/ui/encoding/ProfessionalEncodingScreen.kt",
+    " M app/src/main/java/top/xvii/ffmpegtool/ui/encoding/SimpleEncodingScreen.kt",
+    " M app/src/main/java/top/xvii/ffmpegtool/ui/encoding/StudioProbe.kt",
+    " M app/src/main/java/top/xvii/ffmpegtool/ui/theme/Theme.kt",
+    " M app/src/test/java/top/xvii/ffmpegtool/encoding/EncodingResolverTest.kt",
+    " M app/src/test/java/top/xvii/ffmpegtool/encoding/ExportCoordinatorTest.kt",
+    " M app/src/test/java/top/xvii/ffmpegtool/ui/EncodingViewModelTest.kt",
+    "?? app/src/main/java/top/xvii/ffmpegtool/ui/encoding/StudioDialog.kt",
+    "?? app/src/main/java/top/xvii/ffmpegtool/ui/encoding/StudioFileAndRange.kt",
+    "?? app/src/main/java/top/xvii/ffmpegtool/ui/encoding/StudioPanels.kt",
+    "?? app/src/main/java/top/xvii/ffmpegtool/ui/encoding/StudioResults.kt",
+    "?? app/src/test/java/top/xvii/ffmpegtool/ui/StudioDecimalUnitsTest.kt",
+    "?? app/src/test/java/top/xvii/ffmpegtool/ui/StudioRateLabelTest.kt"
+  ],
+  "copied_files": [
+    {
+      "path": "LICENSE",
+      "mode": "copied",
+      "source_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "delivered_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "source_path": "LICENSE"
+    },
+    {
+      "path": "app/proguard-rules.pro",
+      "mode": "copied",
+      "source_sha256": "6d1ea6a4120046b721a9dc2a3738d7064c18f11e95d45d3a322b875c09ab0bee",
+      "delivered_sha256": "6d1ea6a4120046b721a9dc2a3738d7064c18f11e95d45d3a322b875c09ab0bee",
+      "source_path": "app/proguard-rules.pro"
+    },
+    {
+      "path": "app/src/androidTest/assets/encoding/arib-std-b67.mp4",
+      "mode": "copied",
+      "source_sha256": "c8229cf9ed21854d2a0bd3b2a5a509d5878057734c12311b603f680bf86cae70",
+      "delivered_sha256": "c8229cf9ed21854d2a0bd3b2a5a509d5878057734c12311b603f680bf86cae70",
+      "source_path": "app/src/androidTest/assets/encoding/arib-std-b67.mp4"
+    },
+    {
+      "path": "app/src/androidTest/assets/encoding/smpte2084.mp4",
+      "mode": "copied",
+      "source_sha256": "ec62a7a6ffe4014b933541c64fee88521dadb445746013f1d65035c1ac5f34dd",
+      "delivered_sha256": "ec62a7a6ffe4014b933541c64fee88521dadb445746013f1d65035c1ac5f34dd",
+      "source_path": "app/src/androidTest/assets/encoding/smpte2084.mp4"
+    },
+    {
+      "path": "app/src/androidTest/assets/launcher/v3_foreground.png",
+      "mode": "copied",
+      "source_sha256": "52315cc04725402ed9037fefa986fb9d1a4c5a2cd93d24b9c882628bead4c758",
+      "delivered_sha256": "52315cc04725402ed9037fefa986fb9d1a4c5a2cd93d24b9c882628bead4c758",
+      "source_path": "app/src/androidTest/assets/launcher/v3_foreground.png"
+    },
+    {
+      "path": "app/src/androidTest/assets/launcher/v3_monochrome.png",
+      "mode": "copied",
+      "source_sha256": "5ce52d0a71b24bcd36b9c1f0260f40629d042685128c19b3b18cadb261cb39a9",
+      "delivered_sha256": "5ce52d0a71b24bcd36b9c1f0260f40629d042685128c19b3b18cadb261cb39a9",
+      "source_path": "app/src/androidTest/assets/launcher/v3_monochrome.png"
+    },
+    {
+      "path": "app/src/androidTest/java/top/xvii/zheguang/EncodingDeviceFixture.kt",
+      "mode": "adapted",
+      "source_sha256": "e4fb43dc55cdf7575f4ed708e02706cd56f573348738ab576d7b4e2062979fec",
+      "delivered_sha256": "e6889991df563908c7d88c1d8b165d815815823c952e43295ac22770556b1b15",
+      "source_path": "app/src/androidTest/java/top/xvii/ffmpegtool/EncodingDeviceFixture.kt"
+    },
+    {
+      "path": "app/src/androidTest/java/top/xvii/zheguang/EncodingImportTest.kt",
+      "mode": "adapted",
+      "source_sha256": "0916f4ab4b48bd9d76ab0daaa708373e099f3f33da6f4efe7b8ea677fd5df974",
+      "delivered_sha256": "05900c7da1d752664c606224664cc5db97db4a46544885f34cada5628a1004ca",
+      "source_path": "app/src/androidTest/java/top/xvii/ffmpegtool/EncodingImportTest.kt"
+    },
+    {
+      "path": "app/src/androidTest/java/top/xvii/zheguang/EncodingSourceAccessInstrumentedTest.kt",
+      "mode": "adapted",
+      "source_sha256": "d550939f3dcef596a5252f8025c417e11287f34d608aebe0708f6303774d8046",
+      "delivered_sha256": "9ef0909f2f00cd99b8c46ae4de4e887cd16f8da8578cd20b414134b0efc29d66",
+      "source_path": "app/src/androidTest/java/top/xvii/ffmpegtool/EncodingSourceAccessInstrumentedTest.kt"
+    },
+    {
+      "path": "app/src/androidTest/java/top/xvii/zheguang/EncodingUpgradePickerTest.kt",
+      "mode": "adapted",
+      "source_sha256": "255fab08ea231590d1746b31c371278102b07fcc0f161d4d06352e03eef06562",
+      "delivered_sha256": "98a1772997f8f698d622ef860c8bae65732bbef99c037f02a44d57f1d93c604e",
+      "source_path": "app/src/androidTest/java/top/xvii/ffmpegtool/EncodingUpgradePickerTest.kt"
+    },
+    {
+      "path": "app/src/androidTest/java/top/xvii/zheguang/EncodingWorkflowTest.kt",
+      "mode": "adapted",
+      "source_sha256": "944607781b054a643fa7af934f9102b40b8eb0a59deb33ef0dd4127169ba91e4",
+      "delivered_sha256": "3b0c02a320b4ab6b3d8432e33828f3b6a596ffddddc5b0b5566417aabe10e824",
+      "source_path": "app/src/androidTest/java/top/xvii/ffmpegtool/EncodingWorkflowTest.kt"
+    },
+    {
+      "path": "app/src/androidTest/java/top/xvii/zheguang/FFmpegNativeFixtureTest.kt",
+      "mode": "adapted",
+      "source_sha256": "0bb510bdc86bd39265a14a92c42a83152fc43e2ac63351d83fc4044ac090be43",
+      "delivered_sha256": "9b2d3faa1b91a9d9f89a28c17707f77860affc160113b2d6f74b80c1a8fb2672",
+      "source_path": "app/src/androidTest/java/top/xvii/ffmpegtool/FFmpegNativeFixtureTest.kt"
+    },
+    {
+      "path": "app/src/androidTest/java/top/xvii/zheguang/HardwareEncodeTest.kt",
+      "mode": "adapted",
+      "source_sha256": "5c51004d9e6a9776eb4f8ad3f7d8aaa6ae82e115e213736fa1c82647855c1cc0",
+      "delivered_sha256": "79a74acb500fefb3498a057a2d2d977b52331da48fa7beecbe1d3141bd8e7822",
+      "source_path": "app/src/androidTest/java/top/xvii/ffmpegtool/HardwareEncodeTest.kt"
+    },
+    {
+      "path": "app/src/androidTest/java/top/xvii/zheguang/HdrExportTest.kt",
+      "mode": "adapted",
+      "source_sha256": "b4c3d150933100978b68a760aa5c8b8ea4b17de2d7028c1d6f28e5b74bd22311",
+      "delivered_sha256": "75c399561dcbd913694f3c11d31783e6702c6b338d0799555609601719ac29f6",
+      "source_path": "app/src/androidTest/java/top/xvii/ffmpegtool/HdrExportTest.kt"
+    },
+    {
+      "path": "app/src/androidTest/java/top/xvii/zheguang/LauncherIconInstrumentedTest.kt",
+      "mode": "adapted",
+      "source_sha256": "563674ef365fb8c7b6c4367dd21b4c8306da55ab7867ebd289858edd6122f7fe",
+      "delivered_sha256": "79bab0013b1810c3aeb14d1ed68d1f20222a92b821d0b3e4be7a3174440b9fc6",
+      "source_path": "app/src/androidTest/java/top/xvii/ffmpegtool/LauncherIconInstrumentedTest.kt"
+    },
+    {
+      "path": "app/src/androidTest/java/top/xvii/zheguang/SoftwareEncodeTest.kt",
+      "mode": "adapted",
+      "source_sha256": "4c59ab6524997f6c05cc086a0e7e28c91a6b6302a4b465510b39c25b8dc59df4",
+      "delivered_sha256": "f605bfb77ee2404d013b910ac7c630fa6077cef4f5bd9696c9a8c185439834fd",
+      "source_path": "app/src/androidTest/java/top/xvii/ffmpegtool/SoftwareEncodeTest.kt"
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "mode": "adapted",
+      "source_sha256": "cc20a713f5b075dc818d9d374356cdcc0961b364ff61c0973b047e23586a247b",
+      "delivered_sha256": "2943017fdd2f4cdf7005fbd19292399b04df2bee4cb35620917e1b82a2aca234",
+      "source_path": "app/src/main/AndroidManifest.xml"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/FFmpegLogger.kt",
+      "mode": "adapted",
+      "source_sha256": "41b5cb4a12662614c8a4f8bc2300c39c69c4af8167ac5fa245a08a6da6064ec8",
+      "delivered_sha256": "b09590a76bc0a53a780001c015ab71247db1edbdd5623aee6f02b55eeebb3c15",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/FFmpegLogger.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/ColorPipeline.kt",
+      "mode": "adapted",
+      "source_sha256": "d10af6c91a138779a0bb705740cac13351a63757b207c61c1c9bd0098c0cb5ed",
+      "delivered_sha256": "28eca0696e1ab1d012a3c581cb3680a152bc10dbc86a32897f4834d46d08e247",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/ColorPipeline.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/ColorResolution.kt",
+      "mode": "adapted",
+      "source_sha256": "6d57d37705be9b40c30c82cebb27ceb388940af0ff8d15a85aa3a584e73e1abf",
+      "delivered_sha256": "73847cb0db24f73949d673ddf02ee7abb1c3b5f974e5a5b74eac5f7bfb0b04f1",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/ColorResolution.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/ColorVerification.kt",
+      "mode": "adapted",
+      "source_sha256": "dff48166ebc9514b3d3149b5c72ebd23845c199732b4e9cbd4ce02e958538b68",
+      "delivered_sha256": "5460aa20bd323488a2e73c49aa9795f056eddefd663093e653aa696be3726768",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/ColorVerification.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/EncoderCapabilities.kt",
+      "mode": "adapted",
+      "source_sha256": "1912fa036e9f6d09072b80bc2ea2750c4ecd774f997cacbd25f14f22dcd14df7",
+      "delivered_sha256": "35e78f8e6459e4a7c812d5ea839b2585e789b4c29a916db20f51a5bed7903439",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/EncoderCapabilities.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/EncodingImport.kt",
+      "mode": "adapted",
+      "source_sha256": "735154e3cfc938598099d6c3d5c552f5f1f9c7a5a369c6844b747e79ef95ea97",
+      "delivered_sha256": "1903f09bf9103082c5de6b5e18f265c34a5567078ab66ca232e19955ba952a74",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/EncodingImport.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/EncodingPresetStore.kt",
+      "mode": "adapted",
+      "source_sha256": "41987bdf9d0f692837edfc7a14e21578f2f22535f96e3c93e0652e3374ae1374",
+      "delivered_sha256": "4c863fef73a5c013e447a2a5039307932cc14f5897c39b7a5d3130022f4629b0",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/EncodingPresetStore.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/EncodingResolver.kt",
+      "mode": "adapted",
+      "source_sha256": "93e9a528e4a1f61f23fd2fbb80a558beeab203b6889bac86a297b9cfd8a4b42f",
+      "delivered_sha256": "ff8bb04e982079ceecbbae81f917896b3c3e708d2d95e530c80670f09cb6e421",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/EncodingResolver.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/EncodingSettings.kt",
+      "mode": "adapted",
+      "source_sha256": "3a385007456916de1cc31c82c9941d1aaa55c6b834bfa34b1a6ffb8f90eb35ea",
+      "delivered_sha256": "df300f5ce1762921e9dd3d611cb601592609ffd9736393d49902a633c21d9684",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/EncodingSettings.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/ExportCoordinator.kt",
+      "mode": "adapted",
+      "source_sha256": "a259f145a403c81e94760f6e5c111d170a25c1795cac9121835041594a337e4c",
+      "delivered_sha256": "085f24781b41aa165511badf219e67eb96cc0488c9711902919786c3f6e4ffd5",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/ExportCoordinator.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/ExportDestination.kt",
+      "mode": "adapted",
+      "source_sha256": "7d0e47b35c175ec8bb0b2b3480438f4a6df20f3f09be7118c0226ccb2c9c5372",
+      "delivered_sha256": "66b0ca93cac56d9b1d5ff3d7cac30a497aea217d0b3b8316fd0cbc650de73613",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/ExportDestination.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/ExportPublication.kt",
+      "mode": "adapted",
+      "source_sha256": "65e421615335aac52f24c27cc64003a1325afe9a23198c63e2b2cd85275e6ae5",
+      "delivered_sha256": "863eb12917da59d3e2498faef35626fb8c5da1b9c4b1a540f0807c31b4daf73f",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/ExportPublication.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/FrameTimeline.kt",
+      "mode": "adapted",
+      "source_sha256": "24c893ca0c0a26d500dff121ceba658b4c35b65eb62a0ec972f7e205ee4970aa",
+      "delivered_sha256": "7316c5dcaf652f3c6e896b09d2ddf005316eb209ed4a52f51a2f9a722c75f58e",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/FrameTimeline.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/HardwareOptions.kt",
+      "mode": "adapted",
+      "source_sha256": "2c05fa3f9cc50bdf1a8e30145763854046c9194b0376537f91c8ef214702d7d4",
+      "delivered_sha256": "6d9c54349d88cfe9fc7237b98ea1377d7faa60b612acb020f28756e555c484c9",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/HardwareOptions.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/PortableToneMap.kt",
+      "mode": "adapted",
+      "source_sha256": "fb5b29c73ac970f5f611c49c66fad4c4e1eb76ef0a5bc29e6dc0c84e9f2fe227",
+      "delivered_sha256": "bf164167448e3908f568a7d9e7a2914142e5c44f9acdff3a142b70429299e382",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/PortableToneMap.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/Resolution.kt",
+      "mode": "adapted",
+      "source_sha256": "9396ed49f064fa4607e6f6f7e69daa4e1e283dbc18bd52ffa23934b881abae09",
+      "delivered_sha256": "c50f5af8b6ade0c834fb309d54227a74e0f63ff7baa4e01f97d1d1d889e1b0c7",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/Resolution.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/ResolvedEncoding.kt",
+      "mode": "adapted",
+      "source_sha256": "f125c0e35f8ec38910c2d7c0a0b3961edeec9269f8b7a2d160deba60358d32c4",
+      "delivered_sha256": "f5c7eea1aaa85ebe3e8cffaee1f85928d85c6978154d94f99d24b90b3dffc7ae",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/ResolvedEncoding.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/SizeBudget.kt",
+      "mode": "adapted",
+      "source_sha256": "95db3b81abfe39853503622b361ed766a60f86a0ea89e88b41b59c2aa255da1e",
+      "delivered_sha256": "14840b9d6c271d80ddcc42c10cd9394e26591fa63ae5d2a7664fd7074e60592c",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/SizeBudget.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/SoftwareEncoder.kt",
+      "mode": "adapted",
+      "source_sha256": "c3216c8d15be7821a05624d838dc2d460b31693a8452ceebb90ce85e24c8d5b4",
+      "delivered_sha256": "80bd702c1fb7fa82efdf838c4790539bfc31c07960a005a10ddae8be403c76b9",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/SoftwareEncoder.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/SoftwareOptions.kt",
+      "mode": "adapted",
+      "source_sha256": "2848c514511007f9ae7c492aaea1c58517c86a971614aae2b3d53c9c7c16f23f",
+      "delivered_sha256": "6d97cf04054573ab9ee85534f91e0e65b0bac4b0c766226f38f7cefdf8e01eec",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/SoftwareOptions.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/SourceAccess.kt",
+      "mode": "adapted",
+      "source_sha256": "4d5515f5cae784b49d70d39d857a71f06b78d9752b2d4cc13e1bec5f93f2ecd8",
+      "delivered_sha256": "e10a466a16011507d52297a9cf4ac28824acb9400fb8f67ff60a9e482b2e8335",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/SourceAccess.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/SourceInfo.kt",
+      "mode": "adapted",
+      "source_sha256": "3b73bd3676b87e838db229c179a86777bee141357437f2b89aab7621e95fd898",
+      "delivered_sha256": "c04815d402256dabef68d3de1edb59ed41a55a17170a8fe52529e3321e866d07",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/SourceInfo.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/SourceProbe.kt",
+      "mode": "adapted",
+      "source_sha256": "51488b6fc8568403cf385f3a4daa61bedbbe80375a6fc0707f2b107d1afe0c77",
+      "delivered_sha256": "8bab0b26097bd3fb6006da95fc152832df6dc1adbf7d7e8b4fc132ca84501eba",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/SourceProbe.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/TrackBudget.kt",
+      "mode": "adapted",
+      "source_sha256": "ad1dd10fb2273fbc2a0c03c0d81ae4e9480f1c420779249ccd60633421899834",
+      "delivered_sha256": "6daa17776b11ca652d7906f5b93b6bcc4a2a58dcd6a42c1bc88d3bac8c55076b",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/TrackBudget.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/hardware/CodecCatalog.kt",
+      "mode": "adapted",
+      "source_sha256": "d20b9accaafa4362d8d894b8e807ea8c374b1bf9b7cf6445f3ecb20983afe175",
+      "delivered_sha256": "30c40e5c513ba9ce26fea263617834d496b01786c81c042958200b2f4a71cc5e",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/hardware/CodecCatalog.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/hardware/HardwareEncoder.kt",
+      "mode": "adapted",
+      "source_sha256": "9ad578ddb1cd25c28efdd24db29092e6e9ab535c20a069e793c6a96d592a2a38",
+      "delivered_sha256": "42dd8eb48d9c6e1fbf93155dfab4376397e7f0bec56c432890db91fd17d05d15",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/hardware/HardwareEncoder.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/encoding/hardware/VideoSurfacePipeline.kt",
+      "mode": "adapted",
+      "source_sha256": "9b4838b25aa4a0210dfa797dd066ed55489b88b6798b31880f3feeebcd7ff4fe",
+      "delivered_sha256": "fa2f60457fe4726a02d6e8cdd13b1955310b5dd66f504e6c1f111e03f6174fdf",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/encoding/hardware/VideoSurfacePipeline.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/ffmpeg/CommandArguments.kt",
+      "mode": "adapted",
+      "source_sha256": "a27a7676dea71f28e742917cab02489cd1830ce0340cb51056ac4c0f9db2ab89",
+      "delivered_sha256": "a98b2d60a695284d0a58699187ac0e27cd62d4d38b54be869307f5ec0ad50b56",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/ffmpeg/CommandArguments.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/ffmpeg/CommandExecutionGate.kt",
+      "mode": "adapted",
+      "source_sha256": "5f6f9a9e74ca43a6869501bacc18882f6cb804fcc7fc60b12ff3e42dea19011a",
+      "delivered_sha256": "a951a53098841a09b5575036f1c0d7cf9b3ac04d2779ad7024af3d9701b14537",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/ffmpeg/CommandExecutionGate.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/ffmpeg/FFmpegManager.kt",
+      "mode": "adapted",
+      "source_sha256": "f0c374b63fe79d747e162617a7dc51d637c90d9754aedf2854a72d35a6c8aeb0",
+      "delivered_sha256": "56bacf6a3f88bd19ad7b0af72818a43356c3ce8f25b428971b7fa7b1b54c1063",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/ffmpeg/FFmpegManager.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/ffmpeg/LogSanitizer.kt",
+      "mode": "adapted",
+      "source_sha256": "ba1899a115e47436628baf5839d1de6d4b77d244eae9316b241eb02ecfbf7657",
+      "delivered_sha256": "3c53a9823311bfd313dd8080813349e0bda0409ac40d4ce912fe9df9dfe5b396",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/ffmpeg/LogSanitizer.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/file/DirectInputAccess.kt",
+      "mode": "adapted",
+      "source_sha256": "9b789bf2f6a2b8e40a42aa43cd125302a11c09448292a8af64ef470f9edecc05",
+      "delivered_sha256": "6902e003d97bbaf8990cb456338ea1f0a05d7b3cec01abac3137877e7f3e6e86",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/file/DirectInputAccess.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/file/UriResolver.kt",
+      "mode": "adapted",
+      "source_sha256": "d44c29140a9e1d729b08d1fcb220df1f44eecfd230b7dd3579ed906121df2bbf",
+      "delivered_sha256": "c48f10364970abf26295efe99d9e9519ea9a10cc2d7b8b75807b3e1359afa4ea",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/file/UriResolver.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/logging/FileLogger.kt",
+      "mode": "adapted",
+      "source_sha256": "f3562206de82622655884cb85c10929bc6e2f5a8ff9477363ab2396c13c836d8",
+      "delivered_sha256": "ad464af3d4e249c43b704a27306f275f172d4e9948fd64235a10094ee8d6c2cc",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/logging/FileLogger.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/ui/MainActivity.kt",
+      "mode": "adapted",
+      "source_sha256": "b48d44c1efe131f896677f8cb7d73251710543504912d9c5b31126dfc272f233",
+      "delivered_sha256": "feadbf66ffbed9e6d753dec26467ae79a7150b6bb48627eb8413af88c31ba403",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/ui/MainActivity.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/ui/encoding/EncodingControls.kt",
+      "mode": "adapted",
+      "source_sha256": "b58555e5735425790d2e71ee56a7b0c6a50c8c02c1caed2f93f8afbe0289b9dc",
+      "delivered_sha256": "a37755c93e49c221cba1762854f0bce0112144e90e8b03358f67c07c2f4d4e52",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/ui/encoding/EncodingControls.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/ui/encoding/EncodingPlayback.kt",
+      "mode": "adapted",
+      "source_sha256": "64bde9ee7b66b44e3ecaa35d6a443928e5eda0c903c08b321ab0b7dd3b0671ac",
+      "delivered_sha256": "47a5bb02dd6e88184320d177b2ef3db27fa525f520473ef1ff646cd27c918c7e",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/ui/encoding/EncodingPlayback.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/ui/encoding/EncodingRuntime.kt",
+      "mode": "adapted",
+      "source_sha256": "b89e0527dec8a8a73e536e2738c32fb0e30c2a2900f4fb406dc40416b15f0203",
+      "delivered_sha256": "e0db7913c5d99321cf740e8d9e1e2ee107f62ccf33d451c479d6274fb73c1e14",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/ui/encoding/EncodingRuntime.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/ui/encoding/EncodingStudio.kt",
+      "mode": "adapted",
+      "source_sha256": "45aa64a86209240706e0b4290ea459a679ab16f0987238c7c9d86030b2ee8eec",
+      "delivered_sha256": "75d21603c66517b552abc94a3ad0f3b2b563c4bbc6e3cd101e8948b496c589e1",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/ui/encoding/EncodingStudio.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/ui/encoding/EncodingViewModel.kt",
+      "mode": "adapted",
+      "source_sha256": "fc9ee155db15247d20c8b15f60237a35357160cbe38a7cc250f778adcfeee390",
+      "delivered_sha256": "5c04924b9b2a1176bafce1e493bb0d2489cdd6605a77201b264222ca474e986a",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/ui/encoding/EncodingViewModel.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/ui/encoding/ProfessionalEncodingScreen.kt",
+      "mode": "adapted",
+      "source_sha256": "67fe91e3401b8c630f4817e8ea1a367a850862838359c7b089c010246fc3b999",
+      "delivered_sha256": "3a7aed74cdddb9c6887bd7e1cb062621918270ae5726d21d302f3ccba0119185",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/ui/encoding/ProfessionalEncodingScreen.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/ui/encoding/SimpleEncodingScreen.kt",
+      "mode": "adapted",
+      "source_sha256": "b1c8ac63f2f883f9c3e9538ae1c773bed44bb31cdee5fdafef1f2b9208a87f8a",
+      "delivered_sha256": "1cf001c495d28e5a70c610766d86cd5c9f609c1b51763a7e7e02a25b2e66f88a",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/ui/encoding/SimpleEncodingScreen.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/ui/encoding/StudioDialog.kt",
+      "mode": "adapted",
+      "source_sha256": "627694a81b00d44f85093a51f6ba909eddd12390560e86398c5e0915c19fb72e",
+      "delivered_sha256": "1567686be49d73e705fdd8f34924f52c6bf384c825070112ceb551d2bf2d72e4",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/ui/encoding/StudioDialog.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/ui/encoding/StudioFileAndRange.kt",
+      "mode": "adapted",
+      "source_sha256": "a5781255059c8c66419e0f76510329eec4449f309fbb3f5bc8994e9cd20fcefe",
+      "delivered_sha256": "c89e62c13d63f56a09afa7abbd94f0bba7a35740e7882789ea857aadb47f57a0",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/ui/encoding/StudioFileAndRange.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/ui/encoding/StudioPanels.kt",
+      "mode": "adapted",
+      "source_sha256": "7a5668ec8cb38892092c35ae561a3baecc146d35bb31767727fffe08e8859c81",
+      "delivered_sha256": "32b75f2203d40b41902fa034f4de6521ae16b7e622ab16f32ee6abf848010f93",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/ui/encoding/StudioPanels.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/ui/encoding/StudioProbe.kt",
+      "mode": "adapted",
+      "source_sha256": "cf4fe6ef0de090f3a35e6bac0cd95f24ea9c4681eabf632bd56d128f1ef24e6e",
+      "delivered_sha256": "5569ee25d3945b518d95554f50cce5a329f19020ec7aa43fbaada6cb8feb3a01",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/ui/encoding/StudioProbe.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/ui/encoding/StudioResults.kt",
+      "mode": "adapted",
+      "source_sha256": "5430ef428dbf852ce55d5e661f8815f8dd956b482285ccacc7eef0c7fff6ddfc",
+      "delivered_sha256": "bc765d97fc58d416cb50bd2266295e41ad2c692ffe5f807057278e5884dee69f",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/ui/encoding/StudioResults.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/ui/theme/Theme.kt",
+      "mode": "adapted",
+      "source_sha256": "0cb0219a0f162a4d0fe5ff15019e4beb6a98a2c003c2a7cd75d6744e5f20db02",
+      "delivered_sha256": "6742530fe4f813b18006c19718ad27eb46325de88e3d9b5bde4188218a466942",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/ui/theme/Theme.kt"
+    },
+    {
+      "path": "app/src/main/java/top/xvii/zheguang/ui/theme/Type.kt",
+      "mode": "adapted",
+      "source_sha256": "ca4c969247d2c958e7c28359027b9dc4b925da6690fa01b6627ef6c3fee66687",
+      "delivered_sha256": "7031d57128922238bebe6ab5c1382631b2e78cad468b18c6072af96ee5aa8657",
+      "source_path": "app/src/main/java/top/xvii/ffmpegtool/ui/theme/Type.kt"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher_foreground.xml",
+      "mode": "copied",
+      "source_sha256": "3a99f1aba76db4d6a5a6ad050007148eb3f423905ca2c447bb4540cf2e262e80",
+      "delivered_sha256": "3a99f1aba76db4d6a5a6ad050007148eb3f423905ca2c447bb4540cf2e262e80",
+      "source_path": "app/src/main/res/drawable/ic_launcher_foreground.xml"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher_monochrome.xml",
+      "mode": "copied",
+      "source_sha256": "f26a13141404c60d03bb51f9ad87f81531fdee839316f43c14db14656f18e02c",
+      "delivered_sha256": "f26a13141404c60d03bb51f9ad87f81531fdee839316f43c14db14656f18e02c",
+      "source_path": "app/src/main/res/drawable/ic_launcher_monochrome.xml"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "mode": "copied",
+      "source_sha256": "b69fdd7cb02097d11718cf2fe81a3ce10b7f34388744690035242b00f2c5aebc",
+      "delivered_sha256": "b69fdd7cb02097d11718cf2fe81a3ce10b7f34388744690035242b00f2c5aebc",
+      "source_path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "mode": "copied",
+      "source_sha256": "b69fdd7cb02097d11718cf2fe81a3ce10b7f34388744690035242b00f2c5aebc",
+      "delivered_sha256": "b69fdd7cb02097d11718cf2fe81a3ce10b7f34388744690035242b00f2c5aebc",
+      "source_path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v33/ic_launcher.xml",
+      "mode": "copied",
+      "source_sha256": "d732782afc5a48424ee63348be60075b74eeab71070c73f2c6386938620dcc74",
+      "delivered_sha256": "d732782afc5a48424ee63348be60075b74eeab71070c73f2c6386938620dcc74",
+      "source_path": "app/src/main/res/mipmap-anydpi-v33/ic_launcher.xml"
+    },
+    {
+      "path": "app/src/main/res/mipmap-anydpi-v33/ic_launcher_round.xml",
+      "mode": "copied",
+      "source_sha256": "d732782afc5a48424ee63348be60075b74eeab71070c73f2c6386938620dcc74",
+      "delivered_sha256": "d732782afc5a48424ee63348be60075b74eeab71070c73f2c6386938620dcc74",
+      "source_path": "app/src/main/res/mipmap-anydpi-v33/ic_launcher_round.xml"
+    },
+    {
+      "path": "app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "mode": "copied",
+      "source_sha256": "db15afc54c4d243f28c999d51e70526a9ef64f8353ea7e91cf6360ba91a63d46",
+      "delivered_sha256": "db15afc54c4d243f28c999d51e70526a9ef64f8353ea7e91cf6360ba91a63d46",
+      "source_path": "app/src/main/res/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+      "path": "app/src/main/res/mipmap-hdpi/ic_launcher_round.png",
+      "mode": "copied",
+      "source_sha256": "b158c6ba8f76783c2aa2e87edf74b036d56610de90d119d7daef9557326e3ce9",
+      "delivered_sha256": "b158c6ba8f76783c2aa2e87edf74b036d56610de90d119d7daef9557326e3ce9",
+      "source_path": "app/src/main/res/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+      "path": "app/src/main/res/mipmap-mdpi/ic_launcher.png",
+      "mode": "copied",
+      "source_sha256": "c051fd570703f988b9cbd2e5993ff1b46aef3477f4073db7c1c126036d67f161",
+      "delivered_sha256": "c051fd570703f988b9cbd2e5993ff1b46aef3477f4073db7c1c126036d67f161",
+      "source_path": "app/src/main/res/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+      "path": "app/src/main/res/mipmap-mdpi/ic_launcher_round.png",
+      "mode": "copied",
+      "source_sha256": "093351edfd2a4f524674a8fed3a510e774cdbb9352df5f5cfc738c0bad476b8d",
+      "delivered_sha256": "093351edfd2a4f524674a8fed3a510e774cdbb9352df5f5cfc738c0bad476b8d",
+      "source_path": "app/src/main/res/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "mode": "copied",
+      "source_sha256": "d7d4a3bf6be835b3f23ce0db07ba3c32731160c5136dbcd3f9e2819132f8d52d",
+      "delivered_sha256": "d7d4a3bf6be835b3f23ce0db07ba3c32731160c5136dbcd3f9e2819132f8d52d",
+      "source_path": "app/src/main/res/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xhdpi/ic_launcher_round.png",
+      "mode": "copied",
+      "source_sha256": "10c898112cafa964ea351056336fc6ecda26352799e4d2dd8cc6ca53fcd5eb3e",
+      "delivered_sha256": "10c898112cafa964ea351056336fc6ecda26352799e4d2dd8cc6ca53fcd5eb3e",
+      "source_path": "app/src/main/res/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "mode": "copied",
+      "source_sha256": "a835524d1faba1ca4f410e3a1f92fee61aa273d4151c44d8aa46e145f007030a",
+      "delivered_sha256": "a835524d1faba1ca4f410e3a1f92fee61aa273d4151c44d8aa46e145f007030a",
+      "source_path": "app/src/main/res/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png",
+      "mode": "copied",
+      "source_sha256": "98c4fc871ff19b5af2358c20c7692947f96a64548f5dba4ccb46fe94c9f95fae",
+      "delivered_sha256": "98c4fc871ff19b5af2358c20c7692947f96a64548f5dba4ccb46fe94c9f95fae",
+      "source_path": "app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "mode": "copied",
+      "source_sha256": "0caaa026041fe38a27ad5ce5322813ee87c928f9d866d82b1c8b9415bf0dfaf1",
+      "delivered_sha256": "0caaa026041fe38a27ad5ce5322813ee87c928f9d866d82b1c8b9415bf0dfaf1",
+      "source_path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+      "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "mode": "copied",
+      "source_sha256": "152432fd36670fdb2313c397b0d3137f3c83c73cac52d99e7b13ce6bb1fc9d3b",
+      "delivered_sha256": "152432fd36670fdb2313c397b0d3137f3c83c73cac52d99e7b13ce6bb1fc9d3b",
+      "source_path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+      "path": "app/src/main/res/values/colors.xml",
+      "mode": "adapted",
+      "source_sha256": "6032bfc1ee1d081989465cc0e5916fdb6af1ac8cd3c8510e715c1a01cc2bbc14",
+      "delivered_sha256": "8aeccf82663b8437f2914e75d0cfd59eac76ae8ed2ee2165c1e48b8f4c0a31d3",
+      "source_path": "app/src/main/res/values/colors.xml"
+    },
+    {
+      "path": "app/src/main/res/values/launcher_icon_colors.xml",
+      "mode": "copied",
+      "source_sha256": "5d3ba36233b0951134a0c23c45ba90177d456da05b491ba549c2e072a4fc763b",
+      "delivered_sha256": "5d3ba36233b0951134a0c23c45ba90177d456da05b491ba549c2e072a4fc763b",
+      "source_path": "app/src/main/res/values/launcher_icon_colors.xml"
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "mode": "adapted",
+      "source_sha256": "90351f4871114011e37651a1d675a7cd48611c62d1a80b3fe1f347ef8189f68d",
+      "delivered_sha256": "2483c3ac8dd140d829348280ecb59e62ea6a3b6f3b4b22bb467e0217d01c97cf",
+      "source_path": "app/src/main/res/values/strings.xml"
+    },
+    {
+      "path": "app/src/main/res/values/themes.xml",
+      "mode": "adapted",
+      "source_sha256": "a211a9f4107d497cd49eba8ee2f120189ecd9bbbdcd2baf0e1301c7ce4f61d84",
+      "delivered_sha256": "f55234f5ade32ff10f6517bee163e475ca1d238fed4038b24e77d03306e0ef1c",
+      "source_path": "app/src/main/res/values/themes.xml"
+    },
+    {
+      "path": "app/src/main/res/xml/backup_rules.xml",
+      "mode": "copied",
+      "source_sha256": "03b55fdcf0db7ab13642b95880855ba0fd75135d94d8308a08ade4d70590fb1c",
+      "delivered_sha256": "03b55fdcf0db7ab13642b95880855ba0fd75135d94d8308a08ade4d70590fb1c",
+      "source_path": "app/src/main/res/xml/backup_rules.xml"
+    },
+    {
+      "path": "app/src/main/res/xml/data_extraction_rules.xml",
+      "mode": "copied",
+      "source_sha256": "c4e9bfa4bda7915d8e5d38fd8a6b4375371d4ae620bf82ad9345b39355736e11",
+      "delivered_sha256": "c4e9bfa4bda7915d8e5d38fd8a6b4375371d4ae620bf82ad9345b39355736e11",
+      "source_path": "app/src/main/res/xml/data_extraction_rules.xml"
+    },
+    {
+      "path": "app/src/test/java/top/xvii/zheguang/UriReadAccessTest.kt",
+      "mode": "adapted",
+      "source_sha256": "19cd4c6846e39f771a79e067684e9b71ec1cb41bdea6fc60d87a413d81109b10",
+      "delivered_sha256": "aa4537abc4f296a9af8187ed11e44ffe8a31572db6f4b9967f8b7e0b8fcbcc0c",
+      "source_path": "app/src/test/java/top/xvii/ffmpegtool/UriReadAccessTest.kt"
+    },
+    {
+      "path": "app/src/test/java/top/xvii/zheguang/encoding/ColorPipelineTest.kt",
+      "mode": "adapted",
+      "source_sha256": "ed01899e39389db6fe68f112f9c0bb7627a9997a460b58245bdc28a4bc644166",
+      "delivered_sha256": "62fb6e76cac0ff0d745aae0c39500123daaf78f7b966545e2cd99227fc132aa2",
+      "source_path": "app/src/test/java/top/xvii/ffmpegtool/encoding/ColorPipelineTest.kt"
+    },
+    {
+      "path": "app/src/test/java/top/xvii/zheguang/encoding/ColorVerificationTest.kt",
+      "mode": "adapted",
+      "source_sha256": "a906942e894c82905720a3fae2ada10b8724e3b188d8fbfc98752c54cc67b009",
+      "delivered_sha256": "9db0faf62ee63aaa911df3fa471a5f00c2709945ad7921852c48bbe95c20dd3e",
+      "source_path": "app/src/test/java/top/xvii/ffmpegtool/encoding/ColorVerificationTest.kt"
+    },
+    {
+      "path": "app/src/test/java/top/xvii/zheguang/encoding/EncoderCapabilitiesTest.kt",
+      "mode": "adapted",
+      "source_sha256": "ee530cff400fd5c9c2dd6c61fc722b8c0d767848558bd54414eda7c07cf36175",
+      "delivered_sha256": "0c7a8929403fce84d19e640e79bad860bd680fbfea49bd57c5c70eabef7de3c9",
+      "source_path": "app/src/test/java/top/xvii/ffmpegtool/encoding/EncoderCapabilitiesTest.kt"
+    },
+    {
+      "path": "app/src/test/java/top/xvii/zheguang/encoding/EncodingResolverTest.kt",
+      "mode": "adapted",
+      "source_sha256": "c4fb3ce59192fe0ba274f895d499bad0fe846e527a819953504be19100b29041",
+      "delivered_sha256": "5d1b507bd6ed2d597e17d892f6d856744d618bd999e7408c2fccaaf5f1972c07",
+      "source_path": "app/src/test/java/top/xvii/ffmpegtool/encoding/EncodingResolverTest.kt"
+    },
+    {
+      "path": "app/src/test/java/top/xvii/zheguang/encoding/EncodingSettingsTest.kt",
+      "mode": "adapted",
+      "source_sha256": "cfd5254029ed28124f831cd90da29d1bb0e334b33e1c6321aef1f4fb9173c580",
+      "delivered_sha256": "c9c405d16ed69231936594a382183f80c1a791241fff3c4f2bf353112a78c9ec",
+      "source_path": "app/src/test/java/top/xvii/ffmpegtool/encoding/EncodingSettingsTest.kt"
+    },
+    {
+      "path": "app/src/test/java/top/xvii/zheguang/encoding/ExecutionOptionsTest.kt",
+      "mode": "adapted",
+      "source_sha256": "817b0d6160d8139b87aac042198bf9dc8873bfdcd16f3b0bcee5e9246bf16916",
+      "delivered_sha256": "e5a9dd396c63c9e9e78e1a8ce0b213181275c3a934eaf1ad6fb6d35f8a0e70cd",
+      "source_path": "app/src/test/java/top/xvii/ffmpegtool/encoding/ExecutionOptionsTest.kt"
+    },
+    {
+      "path": "app/src/test/java/top/xvii/zheguang/encoding/ExportCoordinatorTest.kt",
+      "mode": "adapted",
+      "source_sha256": "4fadd1add3eb995f6e6f755236f3a110d68c4734a706a57888c5de6b9f1668c0",
+      "delivered_sha256": "c4593272512e3a692c8404fa8bcded0c12296150c3c0d405f40be0942925e5ce",
+      "source_path": "app/src/test/java/top/xvii/ffmpegtool/encoding/ExportCoordinatorTest.kt"
+    },
+    {
+      "path": "app/src/test/java/top/xvii/zheguang/encoding/ExportPublicationTest.kt",
+      "mode": "adapted",
+      "source_sha256": "258ad4ed623f3f3677259de18e96672baf6d87a0dbeaddc59dc4f7333a2ea217",
+      "delivered_sha256": "dd3637a3811555f14c62aec3cc1ccee6941dc80a255529c2c86b792f9d21de6d",
+      "source_path": "app/src/test/java/top/xvii/ffmpegtool/encoding/ExportPublicationTest.kt"
+    },
+    {
+      "path": "app/src/test/java/top/xvii/zheguang/encoding/HardwareSelectionTest.kt",
+      "mode": "adapted",
+      "source_sha256": "4d9b32fd770a818339e1318e65653b41790b3a4665caf43d8d477aa4d3276fc4",
+      "delivered_sha256": "2e54b0b6f0b33892468ed3712f943506fe2e8fde3aabd06677ac2f7ec8ccc254",
+      "source_path": "app/src/test/java/top/xvii/ffmpegtool/encoding/HardwareSelectionTest.kt"
+    },
+    {
+      "path": "app/src/test/java/top/xvii/zheguang/encoding/NativeSoftwareSampleTest.kt",
+      "mode": "adapted",
+      "source_sha256": "ce02566ccc66dd609e78ededc18c2b4ad8b66444d613c60f02fdf496f6b8aa0b",
+      "delivered_sha256": "b71f168bf9abfb09049ac8e73ee4ca4c8a496ec841dc86903c48358980b95fd9",
+      "source_path": "app/src/test/java/top/xvii/ffmpegtool/encoding/NativeSoftwareSampleTest.kt"
+    },
+    {
+      "path": "app/src/test/java/top/xvii/zheguang/encoding/SoftwareEncoderTest.kt",
+      "mode": "adapted",
+      "source_sha256": "15f5e27702eddf099e82b975b68e0a21578bd52f3fdba8d958dff880a1531c4a",
+      "delivered_sha256": "37123ab9ca55e83132d6bc75dbba8bb2834ff818867cfae6a43e12eaebac15dd",
+      "source_path": "app/src/test/java/top/xvii/ffmpegtool/encoding/SoftwareEncoderTest.kt"
+    },
+    {
+      "path": "app/src/test/java/top/xvii/zheguang/encoding/SourceAccessTest.kt",
+      "mode": "adapted",
+      "source_sha256": "f9fdf338623110cf393619b628181954cb651b13d56c22711ee6fe912155313c",
+      "delivered_sha256": "78cc296ff4447c49e6d6b10484552c00debce2a2c10243cd2f45cc5c9e7d8106",
+      "source_path": "app/src/test/java/top/xvii/ffmpegtool/encoding/SourceAccessTest.kt"
+    },
+    {
+      "path": "app/src/test/java/top/xvii/zheguang/encoding/SourceProbeTest.kt",
+      "mode": "adapted",
+      "source_sha256": "83bbfa9efc67c2f6fd6222f285f53f7b86a5d88baffeaabd5dd65bdd530699f2",
+      "delivered_sha256": "816e279271d42febc8d69b0887a67c2a2b54a003e056778898a352f0f884eb2e",
+      "source_path": "app/src/test/java/top/xvii/ffmpegtool/encoding/SourceProbeTest.kt"
+    },
+    {
+      "path": "app/src/test/java/top/xvii/zheguang/processing/CommandExecutionGateTest.kt",
+      "mode": "adapted",
+      "source_sha256": "0c09b67c1249bc46ebdffe1902a1038bd5f5f6092388c3fb09ca301364b9ceb3",
+      "delivered_sha256": "8f750de5fbb7209ce1e590fa17563d9c70e5c834fa6b8561778d487c40d9aee1",
+      "source_path": "app/src/test/java/top/xvii/ffmpegtool/processing/CommandExecutionGateTest.kt"
+    },
+    {
+      "path": "app/src/test/java/top/xvii/zheguang/ui/EncodingViewModelTest.kt",
+      "mode": "adapted",
+      "source_sha256": "252bc4601066d28322c5307345c5528c8d6bb7d9fdff30b9c47a2f5f23a6cbfc",
+      "delivered_sha256": "b2d35c26a0f46aa13439f22f23c8af0dff123e5773715d3cde20267aa0e2e5bf",
+      "source_path": "app/src/test/java/top/xvii/ffmpegtool/ui/EncodingViewModelTest.kt"
+    },
+    {
+      "path": "app/src/test/java/top/xvii/zheguang/ui/StudioDecimalUnitsTest.kt",
+      "mode": "adapted",
+      "source_sha256": "79917f724c77b4e8c48361e062f2271b188c8041fb100efa90915f93a714bcb8",
+      "delivered_sha256": "9c4123d852a35ea3e384465b9a05fc3f28fc1bec446ac300f5d2ab1e0a42918a",
+      "source_path": "app/src/test/java/top/xvii/ffmpegtool/ui/StudioDecimalUnitsTest.kt"
+    },
+    {
+      "path": "app/src/test/java/top/xvii/zheguang/ui/StudioRateLabelTest.kt",
+      "mode": "adapted",
+      "source_sha256": "26fff65376b06c9cb36ec72483d8bc28d3acd0a06f34067b84c3721b502523a0",
+      "delivered_sha256": "d6ce4ed3d2a17f773d81c2a3bdcc2547cc27c49d9c0697b6c6f58bb8520e949b",
+      "source_path": "app/src/test/java/top/xvii/ffmpegtool/ui/StudioRateLabelTest.kt"
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.jar",
+      "mode": "copied",
+      "source_sha256": "d3b261c2820e9e3d8d639ed084900f11f4a86050a8f83342ade7b6bc9b0d2bdd",
+      "delivered_sha256": "d3b261c2820e9e3d8d639ed084900f11f4a86050a8f83342ade7b6bc9b0d2bdd",
+      "source_path": "gradle/wrapper/gradle-wrapper.jar"
+    },
+    {
+      "path": "gradle/wrapper/gradle-wrapper.properties",
+      "mode": "copied",
+      "source_sha256": "97c07c0b2190d377af98242c833bbaa070c3df592279607f1cc2ea9718c0466b",
+      "delivered_sha256": "97c07c0b2190d377af98242c833bbaa070c3df592279607f1cc2ea9718c0466b",
+      "source_path": "gradle/wrapper/gradle-wrapper.properties"
+    },
+    {
+      "path": "gradlew",
+      "mode": "copied",
+      "source_sha256": "836377d1ff27cf542a572765b5089acdb1a1e87b906132f093d88e370da7af5b",
+      "delivered_sha256": "836377d1ff27cf542a572765b5089acdb1a1e87b906132f093d88e370da7af5b",
+      "source_path": "gradlew"
+    },
+    {
+      "path": "gradlew.bat",
+      "mode": "copied",
+      "source_sha256": "ebf9c2aa9c93f734e3a3d8124f09338a8a81cbb7e1706b18088cd3a445101296",
+      "delivered_sha256": "ebf9c2aa9c93f734e3a3d8124f09338a8a81cbb7e1706b18088cd3a445101296",
+      "source_path": "gradlew.bat"
+    }
+  ],
+  "excluded_unreachable_files": [
+    "app/src/androidTest/java/top/xvii/ffmpegtool/ExampleInstrumentedTest.kt",
+    "app/src/main/java/top/xvii/ffmpegtool/ffmpeg/FormatUtils.kt",
+    "app/src/main/java/top/xvii/ffmpegtool/logging/LogRotationPolicy.kt",
+    "app/src/main/java/top/xvii/ffmpegtool/ui/theme/Color.kt",
+    "app/src/test/java/top/xvii/ffmpegtool/FormatUtilsTest.kt",
+    "app/src/test/java/top/xvii/ffmpegtool/integration/LoggingIntegrationTest.kt",
+    "app/src/test/java/top/xvii/ffmpegtool/logging/LogRotationPolicyTest.kt",
+    "app/src/test/java/top/xvii/ffmpegtool/FFmpegManagerTest.kt",
+    "app/src/test/java/top/xvii/ffmpegtool/FFmpegLoggerTest.kt",
+    "app/src/test/java/top/xvii/ffmpegtool/FFmpegLoggerInitializationTest.kt",
+    "app/src/test/java/top/xvii/ffmpegtool/logging/FileLoggerTest.kt",
+    "app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png",
+    "app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png",
+    "app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png",
+    "app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png",
+    "app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png"
+  ],
+  "rewritten_files": [
+    "app/build.gradle.kts",
+    "app/src/androidTest/java/top/xvii/zheguang/EncodingDeviceFixture.kt",
+    "app/src/androidTest/java/top/xvii/zheguang/EncodingImportTest.kt",
+    "app/src/androidTest/java/top/xvii/zheguang/EncodingSourceAccessInstrumentedTest.kt",
+    "app/src/androidTest/java/top/xvii/zheguang/EncodingUpgradePickerTest.kt",
+    "app/src/androidTest/java/top/xvii/zheguang/EncodingWorkflowTest.kt",
+    "app/src/androidTest/java/top/xvii/zheguang/FFmpegNativeFixtureTest.kt",
+    "app/src/androidTest/java/top/xvii/zheguang/HardwareEncodeTest.kt",
+    "app/src/androidTest/java/top/xvii/zheguang/HdrExportTest.kt",
+    "app/src/androidTest/java/top/xvii/zheguang/LauncherIconInstrumentedTest.kt",
+    "app/src/androidTest/java/top/xvii/zheguang/SoftwareEncodeTest.kt",
+    "app/src/main/AndroidManifest.xml",
+    "app/src/main/java/top/xvii/zheguang/FFmpegLogger.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/ColorPipeline.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/ColorResolution.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/ColorVerification.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/EncoderCapabilities.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/EncodingImport.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/EncodingPresetStore.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/EncodingResolver.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/EncodingSettings.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/ExportCoordinator.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/ExportDestination.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/ExportPublication.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/FrameTimeline.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/HardwareOptions.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/PortableToneMap.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/Resolution.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/ResolvedEncoding.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/SizeBudget.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/SoftwareEncoder.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/SoftwareOptions.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/SourceAccess.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/SourceInfo.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/SourceProbe.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/TrackBudget.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/hardware/CodecCatalog.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/hardware/HardwareEncoder.kt",
+    "app/src/main/java/top/xvii/zheguang/encoding/hardware/VideoSurfacePipeline.kt",
+    "app/src/main/java/top/xvii/zheguang/ffmpeg/CommandArguments.kt",
+    "app/src/main/java/top/xvii/zheguang/ffmpeg/CommandExecutionGate.kt",
+    "app/src/main/java/top/xvii/zheguang/ffmpeg/FFmpegManager.kt",
+    "app/src/main/java/top/xvii/zheguang/ffmpeg/LogSanitizer.kt",
+    "app/src/main/java/top/xvii/zheguang/file/DirectInputAccess.kt",
+    "app/src/main/java/top/xvii/zheguang/file/UriResolver.kt",
+    "app/src/main/java/top/xvii/zheguang/logging/FileLogger.kt",
+    "app/src/main/java/top/xvii/zheguang/ui/MainActivity.kt",
+    "app/src/main/java/top/xvii/zheguang/ui/encoding/EncodingControls.kt",
+    "app/src/main/java/top/xvii/zheguang/ui/encoding/EncodingPlayback.kt",
+    "app/src/main/java/top/xvii/zheguang/ui/encoding/EncodingRuntime.kt",
+    "app/src/main/java/top/xvii/zheguang/ui/encoding/EncodingStudio.kt",
+    "app/src/main/java/top/xvii/zheguang/ui/encoding/EncodingViewModel.kt",
+    "app/src/main/java/top/xvii/zheguang/ui/encoding/ProfessionalEncodingScreen.kt",
+    "app/src/main/java/top/xvii/zheguang/ui/encoding/SimpleEncodingScreen.kt",
+    "app/src/main/java/top/xvii/zheguang/ui/encoding/StudioDialog.kt",
+    "app/src/main/java/top/xvii/zheguang/ui/encoding/StudioFileAndRange.kt",
+    "app/src/main/java/top/xvii/zheguang/ui/encoding/StudioPanels.kt",
+    "app/src/main/java/top/xvii/zheguang/ui/encoding/StudioProbe.kt",
+    "app/src/main/java/top/xvii/zheguang/ui/encoding/StudioResults.kt",
+    "app/src/main/java/top/xvii/zheguang/ui/theme/Theme.kt",
+    "app/src/main/java/top/xvii/zheguang/ui/theme/Type.kt",
+    "app/src/main/res/values/colors.xml",
+    "app/src/main/res/values/strings.xml",
+    "app/src/main/res/values/themes.xml",
+    "app/src/test/java/top/xvii/zheguang/UriReadAccessTest.kt",
+    "app/src/test/java/top/xvii/zheguang/encoding/ColorPipelineTest.kt",
+    "app/src/test/java/top/xvii/zheguang/encoding/ColorVerificationTest.kt",
+    "app/src/test/java/top/xvii/zheguang/encoding/EncoderCapabilitiesTest.kt",
+    "app/src/test/java/top/xvii/zheguang/encoding/EncodingResolverTest.kt",
+    "app/src/test/java/top/xvii/zheguang/encoding/EncodingSettingsTest.kt",
+    "app/src/test/java/top/xvii/zheguang/encoding/ExecutionOptionsTest.kt",
+    "app/src/test/java/top/xvii/zheguang/encoding/ExportCoordinatorTest.kt",
+    "app/src/test/java/top/xvii/zheguang/encoding/ExportPublicationTest.kt",
+    "app/src/test/java/top/xvii/zheguang/encoding/HardwareSelectionTest.kt",
+    "app/src/test/java/top/xvii/zheguang/encoding/NativeSoftwareSampleTest.kt",
+    "app/src/test/java/top/xvii/zheguang/encoding/SoftwareEncoderTest.kt",
+    "app/src/test/java/top/xvii/zheguang/encoding/SourceAccessTest.kt",
+    "app/src/test/java/top/xvii/zheguang/encoding/SourceProbeTest.kt",
+    "app/src/test/java/top/xvii/zheguang/processing/CommandExecutionGateTest.kt",
+    "app/src/test/java/top/xvii/zheguang/ui/EncodingViewModelTest.kt",
+    "app/src/test/java/top/xvii/zheguang/ui/StudioDecimalUnitsTest.kt",
+    "app/src/test/java/top/xvii/zheguang/ui/StudioRateLabelTest.kt",
+    "build.gradle.kts",
+    "gradle.properties",
+    "settings.gradle.kts"
+  ],
+  "new_project_identity": {
+    "app_name": "折光",
+    "project_name": "zheguang",
+    "application_id": "top.xvii.zheguang",
+    "namespace": "top.xvii.zheguang",
+    "version_name": "1.0.0",
+    "version_code": 1,
+    "date": "2026-12-04"
+  },
+  "branding_changes": [
+    "应用名与首页统一读取 app_name=折光",
+    "工程名 zheguang",
+    "applicationId、namespace 和 Kotlin 包路径 top.xvii.zheguang",
+    "主题与日志标记 Zheguang",
+    "默认导出目录 Movies/折光",
+    "版本 1.0.0 / 1",
+    "APK、源码目录和文档统一折光名称"
+  ]
+}
