@@ -38,7 +38,7 @@ Android 7.0+ · 1.0.0 · Kotlin / Jetpack Compose
 配置 `JAVA_HOME` 和 `ANDROID_HOME`。首次构建需联网下载依赖，并接受 Android SDK 许可。
 
 ```bash
-git clone https://github.com/33clov/zg-7960cefd.git zheguang
+git clone https://github.com/33clov/5oqY5YWJ.git zheguang
 cd zheguang
 ```
 
